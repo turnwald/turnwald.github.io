@@ -37,6 +37,8 @@ export const courses = [
       { topic: 'DC Machines / Gleichstrommaschinen', label: 'Dynamics of a Separately Excited DC Machine / Dynamik der fremderregten Gleichstrommaschine (Deutsch)', url: '/labs/aktorik/CH2_Folie47_Dynamik_der_fremderregten_Maschine_interaktiv.html' },
       { topic: 'Synchronous Machines / Synchronmaschinen', label: 'Power and Characteristic Curves / Leistung und Kennlinien (Deutsch)', url: '/labs/aktorik/CH3_Synchronmaschine_Leistung_Kennlinien_interaktiv.html' },
       { topic: 'Synchronous Machines / Synchronmaschinen', label: 'Interactive Phasor Diagram / Interaktives Zeigerdiagramm (Deutsch)', url: '/labs/aktorik/CH3_Synchronmaschine_Zeigerdiagramm_interaktiv_v2.html' },
+      { topic: 'Power Electronics / Leistungselektronik', label: 'PWM: Half Bridge, Full Bridge and Three-Phase Inverter / PWM: Halbbrücke, Vollbrücke und dreiphasiger Wechselrichter (Deutsch)', url: '/labs/aktorik/CH4_PWM_Wechselrichter.html' },
+      { topic: 'BLDC and PMSM Machines / BLDC- und PMSM-Maschinen', label: 'Origin of the Back-EMF / Entstehung der Gegen-EMK (Deutsch)', url: '/labs/aktorik/CH5_BLDC_Geometrie_EMK_v4.html' },
       { topic: 'Drive Sizing / Antriebsauslegung', label: 'PMSM/BLDC Drive Sizing / Auslegung eines PMSM/BLDC-Antriebs (Deutsch)', url: '/labs/aktorik/CH5_Antriebsauslegung_interaktiv.html' }
     ],
     repositories: []
