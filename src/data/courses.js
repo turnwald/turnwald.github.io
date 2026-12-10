@@ -38,6 +38,7 @@ export const courses = [
       { topic: 'Synchronous Machines / Synchronmaschinen', label: 'Power and Characteristic Curves / Leistung und Kennlinien (Deutsch)', url: '/labs/aktorik/CH3_Synchronmaschine_Leistung_Kennlinien_interaktiv.html' },
       { topic: 'Synchronous Machines / Synchronmaschinen', label: 'Interactive Phasor Diagram / Interaktives Zeigerdiagramm (Deutsch)', url: '/labs/aktorik/CH3_Synchronmaschine_Zeigerdiagramm_interaktiv_v2.html' },
       { topic: 'Power Electronics / Leistungselektronik', label: 'PWM: Half Bridge, Full Bridge and Three-Phase Inverter / PWM: Halbbrücke, Vollbrücke und dreiphasiger Wechselrichter (Deutsch)', url: '/labs/aktorik/CH4_PWM_Wechselrichter.html' },
+      { topic: 'Power Electronics / Leistungselektronik', label: 'Control of a Three-Phase Machine / Ansteuerung einer Drehfeldmaschine (Deutsch)', url: '/labs/aktorik/CH4_Ansteuerung_Drehfeldmaschine_v3.html' },
       { topic: 'BLDC and PMSM Machines / BLDC- und PMSM-Maschinen', label: 'Origin of the Back-EMF / Entstehung der Gegen-EMK (Deutsch)', url: '/labs/aktorik/CH5_BLDC_Geometrie_EMK_v4.html' },
       { topic: 'Drive Sizing / Antriebsauslegung', label: 'PMSM/BLDC Drive Sizing / Auslegung eines PMSM/BLDC-Antriebs (Deutsch)', url: '/labs/aktorik/CH5_Antriebsauslegung_interaktiv.html' }
     ],
